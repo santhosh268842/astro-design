@@ -1,117 +1,155 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<link rel="icon" href="./files/logo.png"  type="image/gif" sizes="16x16">
-	<title>ASTRO DESIGNERS | Developers</title>
-	<link rel="stylesheet" href="./files/bootstrap.min.css">
-	<link rel="stylesheet" type="text/css" href="./files/bootstrap-min.css">
-	<link rel="stylesheet" type="text/css" href="./files/style.css">
-	<link rel="stylesheet" type="text/css" href="./files/fontawesome-all.min.css">
-	<link rel="stylesheet" href="./files/font-awesome.min.css">
-	<script src="./files/jquery.min.js.download"></script>
-	<script type="text/javascript" src="./files/jquery.validate.js.download"></script>
-	<script src="./files/bootstrap.min.js.download"></script>
-	<link rel="stylesheet" type="text/css" href="./files/aos.css">
-	<script src="mainscript.js"></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" href="https://fav.farm/🌌" type="image/png">
+	<title>ASTRO DESIGN — Design & Development Studio</title>
 
-	<script>
-	 var str = "nfg{wnin_sha}";
-	function func() { return (str); }
-	console.log(func());
-	</script>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+	<link rel="stylesheet" href="./style.css">
+	<script src="./mainscript.js" defer></script>
 </head>
-<body
-      </body>
-	<nav class="navbar navbar-default navbar-fixed-top">
-		<div class="container-fluid">
-			<div class="navbar-header">
-				<button id="collapse" type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mynavBar">
-					<span style="color: white" ;="" class="icon-bar"></span>
-					<span style="color: white" ;="" class="icon-bar"></span>
-					<span style="color: white" ;="" class="icon-bar"></span>
-				</button>
-				<a class="navbar-brand" href="#"><span class="logo"><img src="./files/logo.png" height="30" width="30" ></span><strong class="heading">&nbsp;<span class="hidden-xs">ASTRO DESIGN</span> </strong></a>
+<body>
+	<div class="orb" style="top:-120px; left:-140px;"></div>
+	<div class="orb cyan" style="bottom:-160px; right:-160px;"></div>
+	<header class="site-header">
+		<nav class="nav">
+			<a class="brand" href="#home">
+				<span class="brand-mark">★</span>
+				<span class="brand-text">ASTRO DESIGN</span>
+			</a>
+			<button class="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+				<i class="fa-solid fa-sun"></i>
+			</button>
+			<button class="nav-toggle" aria-label="Open Menu" aria-expanded="false">
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</button>
+			<ul class="nav-links">
+				<li><a href="#home">Home</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#services">Services</a></li>
+				<li><a href="#team">Team</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+	</header>
+
+	<section id="home" class="hero" data-reveal>
+		<div class="hero-content">
+			<h1><span>Human‑crafted</span> design for bold brands</h1>
+			<p>We blend architecture, interior artistry, and modern web to shape delightful experiences.</p>
+			<div class="hero-cta">
+				<a href="#services" class="btn primary">Explore Services</a>
+				<a href="#contact" class="btn ghost">Start a Project</a>
 			</div>
-			<div class="collapse navbar-collapse" id="mynavBar">
-				<ul class="nav navbar-nav navbar-right">
-					<li id="home-button"><a class="page-scroll" data-toggle="collapse" data-target=".in" href="#home"><span class="link-color">Home</span></a></li>
-					<li id="about-button"><a class="page-scroll" data-toggle="about" href="#about"><span class="link-color">About us</span></a></li>
-					<li id="service-button"><a class="page-scroll" data-toggle="service" href="#services"><span class="link-color">Services</span></a></li>
-					<li id="team-button"><a class="page-scroll" data-toggle="service" href="#team"><span class="link-color">Our Team</span></a></li>
-					<li id="contact-button"><a class="page-scroll" data-toggle="contact" href="#contact"><span class="link-color">Contact Us</span></a></li>
+		</div>
+		<div class="hero-image" role="img" aria-label="Sleek interior with ambient light"></div>
+	</section>
+
+	<section id="about" class="section about" data-reveal>
+		<div class="container two-col">
+			<div class="col image-card">
+				<img src="https://images.unsplash.com/photo-1501045661006-fcebe0257c3f?q=80&w=1400&auto=format&fit=crop" alt="Creative workspace">
+			</div>
+			<div class="col copy">
+				<h2>Know us</h2>
+				<p>Astro Design is an independent studio founded by architects and engineers. Our craft is fueled by curiosity, rigor, and a love for timeless aesthetics.</p>
+				<p>From interior environments to digital products, we partner with clients to design experiences that feel effortless and distinctly human.</p>
+				<ul class="badges">
+					<li><i class="fa-solid fa-award"></i> 6+ Years</li>
+					<li><i class="fa-solid fa-briefcase"></i> 120+ Projects</li>
+					<li><i class="fa-solid fa-earth-europe"></i> Global Clients</li>
 				</ul>
 			</div>
 		</div>
-	</nav>
-	<div class="container-fluid background-cover">
-		<div class="row" id="home">
-			<div class="col-lg-12">
-				<div class="home-content">
-					<h1 data-aos="fade-down" data-aos-easing="linear" data-aos-duration="700" class="aos-init aos-animate">
-						<span class="comapny-name">ASTRO </span>
-						<span class="comapny-name-second">DESIGNERS</span>
-					</h1><br>
-					<p >WE DESIGN dffsdfsdfsfsdfsdfsdfsdfFOR YOU.</p>
-				</div>
+	</section>
+
+	<section id="services" class="section services" data-reveal="stagger">
+		<div class="container">
+			<h2>Services</h2>
+			<div class="cards">
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200&auto=format&fit=crop" alt="Product design">
+					<h3>Brand & Visual Systems</h3>
+					<p>Logos, typography, palettes, and design systems that scale with you.</p>
+				</article>
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=1200&auto=format&fit=crop" alt="Interior concept">
+					<h3>Interior & Spatial</h3>
+					<p>Minimal interiors and spatial storytelling for retail, offices, and homes.</p>
+				</article>
+				<article class="card">
+					<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop" alt="Web development">
+					<h3>Web Design & Build</h3>
+					<p>Accessible, fast sites with thoughtful motion and content strategy.</p>
+				</article>
 			</div>
 		</div>
-	</div>
-	<section class="know-more">
-	<div class="know-us">
-		<h1 class="text-center">Know us</h1>
-	</div>
-	<p class="know-para">
-		Picasso Design is startup that was started by a group of young Architects
-and Engineers pusuing their Degree courses.
-Our strength is our hard work and dedication of these young people.
-These young people's hardwork made great impact in its growth.
-Our startup has done lot's project of in the feild of Ineterior design and wall designing
-and in IT adminnistration.
-	</p>
-</section>
-</body>
-	<script type="text/javascript">
-	$(document).ready(function () {
-	    //Disable mouse right click
-	    $("body").on("contextmenu",function(e){
-	        return false;
-	    });
-	});
-	</script>
-	<script type="text/javascript">
-		$(document).ready(function(){
-			$('.collapse').click(function(){
-				$("nav").toggleClass('scrolled');
-			});
-		});
-	</script>
-	<script type="text/javascript">
-		$(document).ready(function(){
-			$(window).scroll(function(){
-				$("nav").toggleClass('scrolled', $(this).scrollTop() > 1);
-				$('.collapse').toggleClass('scrolled', $(this).scrollTop() > 2);
+	</section>
 
-				$("nav").toggleClass('boxshadow', $(this).scrollTop() > 200);
-			});
-		});
-	</script>
-	<script type="text/javascript">
-		$(document).ready(function(){
+	<section id="team" class="section team" data-reveal="stagger">
+		<div class="container">
+			<h2>Our Team</h2>
+			<div class="avatars">
+				<figure class="avatar">
+					<img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop" alt="Founder">
+					<figcaption>
+						<strong>Ari</strong>
+						<span>Creative Director</span>
+					</figcaption>
+				</figure>
+				<figure class="avatar">
+					<img src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=600&auto=format&fit=crop" alt="Lead Designer">
+					<figcaption>
+						<strong>Maya</strong>
+						<span>Lead Designer</span>
+					</figcaption>
+				</figure>
+				<figure class="avatar">
+					<img src="https://images.unsplash.com/photo-1541533260371-b8fc9b596d84?q=80&w=600&auto=format&fit=crop" alt="Engineer">
+					<figcaption>
+						<strong>Ken</strong>
+						<span>Engineer</span>
+					</figcaption>
+				</figure>
+			</div>
+		</div>
+	</section>
 
-			$(document).ready(function () {
-	    $("nav").find("li").on("click", "a", function () {
-	        $('.navbar-collapse.in').collapse('hide');
-	    });
-	});
-		});
-	</script>
-	<script type="text/javascript" src="./Abeyaantrix_files/aos.js.download"></script>
-	<script type="text/javascript">
-		AOS.init();
-	</script>
-
-
+	<section id="contact" class="section contact" data-reveal>
+		<div class="container two-col">
+			<div class="col copy">
+				<h2>Contact</h2>
+				<p>Tell us about your idea, timeline, and goals. We usually respond within 1–2 business days.</p>
+				<ul class="contact-list">
+					<li><i class="fa-solid fa-envelope"></i> hello@astrodesign.studio</li>
+					<li><i class="fa-solid fa-location-dot"></i> Remote • Worldwide</li>
+				</ul>
+			</div>
+			<div class="col form-col">
+				<form id="contactForm" novalidate>
+					<div class="form-row">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" placeholder="Your name" required>
+					</div>
+					<div class="form-row">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" placeholder="you@company.com" required>
+					</div>
+					<div class="form-row">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" placeholder="Tell us about your project" required></textarea>
+					</div>
+					<button type="submit" class="btn primary full">Send message</button>
+					<p class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</div>
+	</section>
 </body>
 </html>
+
